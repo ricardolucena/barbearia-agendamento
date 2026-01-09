@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+* { -webkit-tap-highlight-color: transparent; }
+
+.gradient-bg {
+  background:
+    radial-gradient(900px circle at 20% 10%, rgba(14,165,233,0.22), transparent 55%),
+    radial-gradient(700px circle at 80% 25%, rgba(99,102,241,0.18), transparent 55%),
+    radial-gradient(900px circle at 50% 85%, rgba(16,185,129,0.10), transparent 55%);
+}
+
+.glass {
+  background: rgba(15, 23, 42, 0.62);
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  backdrop-filter: blur(10px);
+}
+
+.container-x { @apply mx-auto w-full max-w-6xl px-4; }
+
+.btn { @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2 font-semibold transition; }
+.btn-primary { @apply btn bg-sky-500 text-slate-950 hover:bg-sky-400; }
+.btn-ghost { @apply btn bg-white/5 hover:bg-white/10 border border-white/10; }
+.btn-danger { @apply btn bg-rose-500 text-slate-950 hover:bg-rose-400; }
+
+.input { @apply w-full rounded-xl bg-black/30 border border-white/10 px-3 py-2 text-sm outline-none focus:border-sky-400/50; }
+.card { @apply rounded-2xl glass shadow-soft; }
+
+.h1 { @apply text-3xl md:text-4xl font-black tracking-tight; }
+.p { @apply text-slate-200/85 leading-relaxed; }
+.badge { @apply inline-flex items-center gap-2 rounded-full px-3 py-1 text-xs font-semibold bg-white/5 border border-white/10; }
